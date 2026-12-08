@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ## I am Sneh Joshi , I am an IT graduate.
 
 **Currently Learning and Exploring Data Analytics.**
