@@ -9,7 +9,7 @@ Technologies and Platforms I work with :
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/streamlit-150458?style=for-the-badge&logo=streamlit&logoColor=white)
+[![Streamlit](https://shields.io)](https://streamlit.io)
 ![Tableau](https://img.shields.io/badge/Tableau-150458?style=for-the-badge&logo=Tableau&logoColor=white)
 
 ---
