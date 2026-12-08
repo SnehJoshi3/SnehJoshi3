@@ -12,6 +12,5 @@ Technologies and Platforms I work with :
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF2C2C?style=for-the-badge&logo=Streamlit&logoColor=Red)
 ![Tableau](https://img.shields.io/badge/Tableau-150458?style=for-the-badge&logo=Tableau&logoColor=white)
 ![Numpy](https://img.shields.io/badge/Numpy-ADD8E6?style=for-the-badge&logo=Numpy&logoColor=blue)
-
+![SQL](https://img.shields.io/badge/SQL-FFA500?style=for-the-badge&logo=Mysql&logoColor=black)
 ---
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/8828c44b-0f65-4b00-833c-278009d1d17b" />
